@@ -1,8 +1,7 @@
 export interface VideoItem {
   title: string;
-  description?: string;
-  youtube?: string;
-  src?: string;
+  youtube: string;
+  cover?: string;
 }
 
 export const videos: VideoItem[] = [];
