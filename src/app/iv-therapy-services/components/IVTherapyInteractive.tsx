@@ -237,8 +237,8 @@ export default function IVTherapyInteractive() {
                 style={{ height: 'clamp(240px, 55vw, 650px)' }}
               >
                 <AppImage
-                  src="/assets/images/foto-dra.webp"
-                  alt="Dra. Ana Laura Díaz Poveda, Medicina General, Panamá"
+                  src="/assets/images/portada-website.jpg"
+                  alt="Dra. Ana Laura Díaz Poveda, Médico y Speaker en salud, Panamá"
                   width={600}
                   height={650}
                   className="w-full h-full"
