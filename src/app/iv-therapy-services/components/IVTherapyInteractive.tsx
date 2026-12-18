@@ -6,6 +6,10 @@ import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import { useTranslation } from '@/context/LanguageContext';
 
+const WHATSAPP_BOOKING =
+  'https://wa.me/50766122773?text=' +
+  encodeURIComponent('Hola, quisiera agendar una cita con la Dra. Ana Laura Díaz');
+
 export default function IVTherapyInteractive() {
   const { t, tObj, lang } = useTranslation();
   const [bookOpen, setBookOpen] = useState(false);
@@ -179,8 +183,10 @@ export default function IVTherapyInteractive() {
                   animation: 'animationIn 0.7s cubic-bezier(0.16,1,0.3,1) 0.5s both',
                 }}
               >
-                <button
-                  onClick={() => setBookOpen(true)}
+                <a
+                  href={WHATSAPP_BOOKING}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 lg:px-8 py-2.5 lg:py-4 text-sm lg:text-base font-semibold text-white transition-all"
                   style={{
                     background: 'var(--color-accent)',
@@ -188,17 +194,17 @@ export default function IVTherapyInteractive() {
                     fontFamily: 'var(--font-body)',
                   }}
                   onMouseEnter={(e) => {
-                    (e.currentTarget as HTMLButtonElement).style.transform = 'scale(1.02)';
-                    (e.currentTarget as HTMLButtonElement).style.background = '#d4926a';
+                    (e.currentTarget as HTMLAnchorElement).style.transform = 'scale(1.02)';
+                    (e.currentTarget as HTMLAnchorElement).style.background = '#d4926a';
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLButtonElement).style.transform = 'scale(1)';
-                    (e.currentTarget as HTMLButtonElement).style.background = 'var(--color-accent)';
+                    (e.currentTarget as HTMLAnchorElement).style.transform = 'scale(1)';
+                    (e.currentTarget as HTMLAnchorElement).style.background = 'var(--color-accent)';
                   }}
                 >
                   {t('iv_hero.cta')}
                   <Icon name="ArrowRightIcon" size={18} variant="outline" />
-                </button>
+                </a>
                 <Link
                   href="/charlas-para-empresas"
                   className="inline-flex items-center gap-2 px-4 lg:px-8 py-2.5 lg:py-4 text-sm lg:text-base font-semibold transition-all"
