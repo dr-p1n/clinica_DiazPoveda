@@ -17,7 +17,6 @@ export default function Header() {
     { href: '/iv-therapy-services', labelKey: 'nav.iv' },
     { href: '/charlas-para-empresas', labelKey: 'nav.corporate' },
     { href: '/med-tech-startup', labelKey: 'nav.medtech' },
-    { href: '/education', labelKey: 'nav.education' },
   ];
 
   return (
