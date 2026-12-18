@@ -232,7 +232,7 @@ export default function IVTherapyInteractive() {
                   width={600}
                   height={650}
                   className="w-full h-full"
-                  style={{ objectFit: 'cover', objectPosition: 'top center' }}
+                  style={{ objectFit: 'cover', objectPosition: 'center 35%' }}
                   priority
                 />
               </div>
