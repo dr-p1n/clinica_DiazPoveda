@@ -2,9 +2,15 @@
   "nav": {
     "iv": "Consultas",
     "corporate": "Charlas empresariales",
+    "videos": "Videos",
     "medtech": "DOCTI",
     "education": "Artículos y relatos",
     "book": "Agendar cita"
+  },
+  "videos": {
+    "title": "Videos",
+    "subtitle": "Contenido educativo para entender tu salud con claridad.",
+    "empty": "Próximamente: videos educativos de salud."
   },
   "iv_hero": {
     "headline": "La salud empieza por entenderla.",

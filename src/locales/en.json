@@ -2,9 +2,15 @@
   "nav": {
     "iv": "Consultations",
     "corporate": "Corporate talks",
+    "videos": "Videos",
     "medtech": "DOCTI",
     "education": "Articles & stories",
     "book": "Book a session"
+  },
+  "videos": {
+    "title": "Videos",
+    "subtitle": "Educational content to understand your health clearly.",
+    "empty": "Coming soon: educational health videos."
   },
   "iv_hero": {
     "headline": "Health starts with understanding it.",
