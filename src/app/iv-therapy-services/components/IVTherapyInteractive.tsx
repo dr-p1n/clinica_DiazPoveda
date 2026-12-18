@@ -96,7 +96,9 @@ export default function IVTherapyInteractive() {
             {[t('iv_hero.badge1'), t('iv_hero.badge2'), t('iv_hero.badge3')].map((badge, i) => (
               <span
                 key={badge}
-                className="font-semibold uppercase px-2 py-1 rounded-pill float-anim"
+                className={`font-semibold uppercase px-2 py-1 rounded-pill float-anim text-center ${
+                  i === 2 ? 'col-span-2 justify-self-center' : ''
+                }`}
                 style={{
                   background: 'var(--color-primary)',
                   color: 'var(--color-text)',
