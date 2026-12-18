@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import CorporateBanner from '@/components/CorporateBanner';
 import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import { useTranslation } from '@/context/LanguageContext';
@@ -205,7 +206,7 @@ export default function IVTherapyInteractive() {
                   <Icon name="ArrowRightIcon" size={18} variant="outline" />
                 </a>
                 <Link
-                  href="/charlas-para-empresas"
+                  href="/charlas-para-empresas#paquetes"
                   className="inline-flex items-center gap-2 px-4 lg:px-8 py-2.5 lg:py-4 text-sm lg:text-base font-semibold transition-all"
                   style={{
                     background: 'transparent',
@@ -339,6 +340,8 @@ export default function IVTherapyInteractive() {
           </div>
         </div>
       </section>
+
+      <CorporateBanner />
 
       {/* ── HOW IT WORKS ── */}
       <section
@@ -578,6 +581,8 @@ export default function IVTherapyInteractive() {
           </div>
         </div>
       </section>
+
+      <CorporateBanner />
 
       {/* ── CTA BLOCK ── */}
       <section

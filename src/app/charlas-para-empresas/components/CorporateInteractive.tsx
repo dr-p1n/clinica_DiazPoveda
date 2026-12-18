@@ -223,7 +223,14 @@ export default function CorporateInteractive() {
       </section>
 
       {/* ── PACKAGES ── */}
-      <section style={{ background: 'var(--color-surface)', padding: 'var(--section-padding) 0' }}>
+      <section
+        id="paquetes"
+        style={{
+          background: 'var(--color-surface)',
+          padding: 'var(--section-padding) 0',
+          scrollMarginTop: '80px',
+        }}
+      >
         <div className="mx-auto px-6" style={{ maxWidth: '1100px' }}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {packages.map((pkg, i) => (
