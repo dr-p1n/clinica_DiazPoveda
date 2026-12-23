@@ -92,7 +92,7 @@
         "name": "Essential Talk",
         "desc": "A talk to raise your team's awareness on a key health topic, chosen from the available topics menu. Ideal as a first step or a one-time activity.",
         "features": [
-          "45–60 minutes, in-person or virtual",
+          "15–35 minutes, in-person or virtual",
           "1 topic of your choice",
           "Q&A session",
           "PDF summary for participants"
@@ -104,7 +104,7 @@
         "name": "Talk + Practical Workshop",
         "desc": "Talk + hands-on activity where your team puts what they learn into practice right away. Ideal for topics like First Aid, stress management, or active breaks.",
         "features": [
-          "90–120 minutes",
+          "45–60 minutes",
           "Hands-on activity tailored to the topic",
           "Digital resources to reinforce what was learned after the session"
         ],
