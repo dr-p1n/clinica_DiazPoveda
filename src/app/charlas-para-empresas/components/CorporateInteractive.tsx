@@ -232,7 +232,7 @@ export default function CorporateInteractive() {
         }}
       >
         <div className="mx-auto px-6" style={{ maxWidth: '1100px' }}>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {packages.map((pkg, i) => (
               <div
                 key={pkg.id}
@@ -309,54 +309,50 @@ export default function CorporateInteractive() {
                 </button>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
 
-      {/* ── TOPICS ── */}
-      <section style={{ background: 'var(--color-bg)', padding: 'var(--section-padding) 0' }}>
-        <div className="mx-auto px-6" style={{ maxWidth: '1100px' }}>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-            {/* Topics */}
+            {/* Topics card */}
             <div
-              className="animate-on-scroll"
-              style={{ animation: 'animationIn 0.7s cubic-bezier(0.16,1,0.3,1) both' }}
+              className="flex flex-col animate-on-scroll"
+              style={{
+                background: '#B5572F',
+                borderRadius: '20px',
+                padding: '32px',
+                animation: 'animationIn 0.7s cubic-bezier(0.16,1,0.3,1) 0.4s both',
+              }}
             >
-              <h2
-                className="font-display mb-8"
-                style={{
-                  fontSize: 'clamp(26px, 4vw, 40px)',
-                  fontWeight: 300,
-                  color: 'var(--color-text)',
-                }}
+              <h3
+                className="font-display mb-6"
+                style={{ fontSize: '24px', fontWeight: 400, color: '#fff' }}
               >
                 {t('corporate.topics_title')}
-              </h2>
-              <ul className="flex flex-col gap-3 mb-6">
+              </h3>
+              <ul className="flex flex-col gap-2.5 mb-6 flex-1">
                 {topics.map((topic) => (
                   <li
                     key={topic}
-                    className="flex items-start gap-3 text-base"
-                    style={{ color: 'var(--color-text)', fontFamily: 'var(--font-body)' }}
+                    className="flex items-start gap-2.5 text-sm"
+                    style={{ color: '#fff', fontFamily: 'var(--font-body)' }}
                   >
-                    <span
-                      className="mt-1 w-5 h-5 rounded-full flex items-center justify-center shrink-0 text-xs"
-                      style={{ background: 'var(--color-primary)', color: 'var(--color-accent)' }}
-                    >
-                      ✦
-                    </span>
+                    <span style={{ marginTop: '3px', flexShrink: 0 }}>✦</span>
                     {topic}
                   </li>
                 ))}
               </ul>
               <p
                 className="text-sm italic"
-                style={{ color: 'var(--color-muted)', fontFamily: 'var(--font-body)' }}
+                style={{ color: '#fff', fontFamily: 'var(--font-body)' }}
               >
                 {t('corporate.topics_note')}
               </p>
             </div>
+          </div>
+        </div>
+      </section>
 
+      {/* ── EXTRAS ── */}
+      <section style={{ background: 'var(--color-bg)', padding: 'var(--section-padding) 0' }}>
+        <div className="mx-auto px-6" style={{ maxWidth: '720px' }}>
+          <div>
             {/* Extras */}
             <div
               className="animate-on-scroll"
