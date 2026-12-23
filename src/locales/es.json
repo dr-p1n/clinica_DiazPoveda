@@ -121,19 +121,6 @@
           "Renovable cada trimestre"
         ],
         "featured": false
-      },
-      {
-        "id": "calendar",
-        "name": "Calendario de Fechas Especiales",
-        "desc": "Charlas en las fechas clave de salud del año, para que tu empresa celebre cada una con una actividad lista y con respaldo médico. Ideal para equipos de Recursos Humanos que planifican su calendario anual.",
-        "features": [
-          "3 a 4 charlas al año",
-          "Mes del Corazón (febrero), Día de la Salud Mental (octubre), Octubre Rosa y Noviembre Azul",
-          "Fechas planificadas desde el inicio del año",
-          "Contenido adaptado a cada fecha",
-          "Mejor tarifa por sesión que las charlas individuales"
-        ],
-        "featured": false
       }
     ],
     "topics_title": "Menú de temas",

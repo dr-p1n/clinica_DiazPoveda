@@ -232,7 +232,7 @@ export default function CorporateInteractive() {
         }}
       >
         <div className="mx-auto px-6" style={{ maxWidth: '1100px' }}>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {packages.map((pkg, i) => (
               <div
                 key={pkg.id}

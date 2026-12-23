@@ -121,19 +121,6 @@
           "Renewable each quarter"
         ],
         "featured": false
-      },
-      {
-        "id": "calendar",
-        "name": "Special Dates Calendar",
-        "desc": "Talks on key health dates throughout the year, so your company celebrates each one with a ready-made, medically backed activity.",
-        "features": [
-          "3 to 4 talks per year",
-          "Heart Month (Feb), World Mental Health Day (Oct), Pink October & Blue November",
-          "Dates planned from the start of the year",
-          "Content tailored to each date",
-          "Better per-session rate than individual talks"
-        ],
-        "featured": false
       }
     ],
     "topics_title": "Topics menu",
